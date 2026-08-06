@@ -1,9 +1,7 @@
 # 🎨 QR Code Generator (Custom Color & Size)
 
-📞 Contact the Developer
-
-Name: Jahid
-WhatsApp: +8801309495010
+## Name: Jahid
+## WhatsApp: +8801309495010
 
 
 A simple Python project to generate QR codes with **custom foreground color**, **background color**, **box size**, and **border size**.
